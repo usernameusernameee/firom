@@ -1,0 +1,9 @@
+#product-image > img{
+    height: 100px;
+}
+header > a {
+    text-decoration: none;
+    display: inline-block;
+    padding : 5px;
+    color: black;
+}

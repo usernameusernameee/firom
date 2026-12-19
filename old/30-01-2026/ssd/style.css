@@ -1,0 +1,16 @@
+.ad-img {
+    width:15vw;
+    //fit-content: contain;
+    border-radius: 5px;
+}
+#ad {
+    display:flex;
+    width:90vw;
+    flex-wrap:wrap;
+    border:1px solid black;
+    border-radius: 5px;
+}
+.ad-item {
+    border:1px solid black;
+    border-radius: 5px;
+}

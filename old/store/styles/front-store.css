@@ -1,0 +1,114 @@
+@media only screen and (max-width: 600px) {
+
+    #products-container {
+        display: flex;
+    }
+    
+    #product-container {
+        background:linear-gradient(to bottom, #f5f3c6, #f5f2b5, #f5f19d);
+        margin:2vw;
+        padding-top:5px;
+        padding-bottom:5px;
+    }
+
+    img {
+        width:15vw;
+        height:15vw;
+    }
+}
+@media (min-width: 600px && max-width: 767px ) {
+
+    #products-container {
+        display: flex;
+    }
+
+    #product-container {
+        background:linear-gradient(to bottom, #f5f3c6, #f5f2b5, #f5f19d);
+        margin:2vw;
+        padding-top:5px;
+        padding-bottom:5px;
+    }
+
+    img {
+        width:15vw;
+        height:15vw;
+    }
+}
+@media only screen and (min-width: 600px) {
+    
+    #products-container {
+        display: flex;
+    }
+
+    #product-container {
+        background:linear-gradient(to bottom, #f5f3c6, #f5f2b5, #f5f19d);
+        margin:2vw;
+        padding-top:5px;
+        padding-bottom:5px;
+    }
+
+    img {
+        width:15vw;
+        height:15vw;
+    }
+}
+@media only screen and (min-width: 768px) {
+    
+    #products-container {
+        display: flex;
+    }
+
+    #product-container {
+        background:linear-gradient(to bottom, #f5f3c6, #f5f2b5, #f5f19d);
+        margin:2vw;
+        padding-top:5px;
+        padding-bottom:5px;
+    }
+
+    img {
+        width:15vw;
+        height:15vw;
+    }
+
+}
+
+@media only screen and (min-width: 992px) {
+    
+    #products-container {
+        display: flex;
+    }
+
+    #product-container {
+        background:linear-gradient(to bottom, #f5f3c6, #f5f2b5, #f5f19d);
+        margin:2vw;
+        padding-top:5px;
+        padding-bottom:5px;
+    }
+
+    img {
+        width:15vw;
+        height:15vw;
+    }
+
+}
+
+@media only screen and (min-width: 1200px) {
+    
+    #products-container {
+        display: flex;
+    }
+    
+    #product-container {
+        display: flex;
+        border: thin silver solid;
+        background:linear-gradient(to bottom, #f5f3c6, #f5f2b5, #f5f19d);
+        margin:2vw;
+        padding-top:5px;
+        padding-bottom:5px;
+    }
+    
+    img {
+        width:15vw;
+        height:15vw;
+    }
+}

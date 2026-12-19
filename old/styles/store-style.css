@@ -1,0 +1,19 @@
+nav {
+    display: flex;
+}
+.section {
+    display: inline;
+    margin:15px;
+}
+#container {
+    display: flex;
+}
+#store {
+    padding:5px;
+}
+figure > img {
+    width: 10vw;
+}
+.item {
+    width:30vw;
+}
